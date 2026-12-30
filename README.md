@@ -66,6 +66,24 @@ The system automatically generates:
 Open the Power BI dashboard and select Refresh
 to update the visualizations.
 
+## Using Your Own Data
+
+1. Replace `coffee_sales.csv` with your own sales dataset.
+2. Ensure the dataset contains the following columns:
+
+   - Order_ID
+   - Date
+   - Time (HH:MM)
+   - Product
+   - Quantity
+   - Price
+
+3. Run `python main.py` to process the data and generate the PDF report.
+4. Open `dashboard.pbix` in Power BI Desktop.
+5. Update the data source path to your local `processed_sales.csv` file.
+6. Refresh the dashboard to view your updated sales analytics.
+
+
 ## Author
 
 Najd Alluhayb  
