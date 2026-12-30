@@ -28,7 +28,7 @@ dashboard and automated PDF reports.
 
 ## Dashboard Preview
 
-![Moasher Dashboard](images/dashboard.png)
+![Moasher Dashboard](dashboard.png)
 
 ## Key Findings
 | Metric | Result |
